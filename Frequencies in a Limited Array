@@ -1,0 +1,19 @@
+import java.util.*;
+
+class Solution {
+    public List<Integer> frequencyCount(int[] arr) {
+        int n = arr.length;
+        int[] counts = new int[n];
+        for (int num : arr) {
+            if (num >= 1 && num <= n) {
+                counts[num - 1]++;
+            }
+        }
+        List<Integer> result = new ArrayList<>();
+        for (int i = 0; i < n; i++) {
+            result.add(counts[i]);
+        }
+
+        return result;
+    }
+}
